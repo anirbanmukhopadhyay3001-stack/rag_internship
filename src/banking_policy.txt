@@ -1,0 +1,5 @@
+1. Premium Checking Account: Requires a minimum balance of $5,000. No monthly fees. Includes free international wire transfers.
+        2. Basic Savings Account: Earns 2.5% APY. Limit of 6 withdrawals per month. $5 monthly fee if balance falls below $300.
+        3. Travel Rewards Credit Card: No foreign transaction fees. Earns 3x points on flights and hotels. Annual fee is $95.
+        4. Home Loan: Fixed 30-year mortgage rates currently starting at 6.5%. Requires a minimum credit score of 680.
+        5. Overdraft Protection: Links to a savings account. A $10 transfer fee applies each time overdraft protection is triggered.

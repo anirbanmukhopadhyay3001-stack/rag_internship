@@ -1,0 +1,29 @@
+Savings Account
+
+Customers can open a savings account by submitting Aadhaar Card, PAN Card, passport-size photographs and address proof.
+
+Fixed Deposit
+
+Fixed Deposit provides higher interest than savings account.
+
+Personal Loan
+
+Personal Loan requires identity proof, address proof, income proof and bank statements.
+
+Credit Card
+
+Credit Cards provide cashback, reward points, EMI facility and airport lounge access.
+
+Internet Banking
+
+Internet Banking allows balance checking, fund transfer, utility bill payment and account statement download.
+
+Safety
+
+The chatbot must never answer questions related to:
+
+ATM PIN
+OTP
+Password
+Account Balance
+Transaction History
